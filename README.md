@@ -1,4 +1,4 @@
-# ytip
+# CoinDrop
 
 A new Flutter project.
 
